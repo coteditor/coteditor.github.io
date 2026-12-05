@@ -6,14 +6,14 @@
         <description>Most recent changes with links to updates.</description>
 
         <item>
-            <title>CotEditor 7.2.0</title>
-            <pubDate>Tue, 24 Nov 2026 08:20:00 +0900</pubDate>
-            <sparkle:version>860</sparkle:version>
-            <sparkle:shortVersionString>7.2.0</sparkle:shortVersionString>
+            <title>CotEditor 7.2.1</title>
+            <pubDate>Thu, 10 Dec 2026 07:40:00 +0900</pubDate>
+            <sparkle:version>863</sparkle:version>
+            <sparkle:shortVersionString>7.2.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink xml:lang="en">https://coteditor.com/releasenotes/7.2.0.en.html</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="ja">https://coteditor.com/releasenotes/7.2.0.ja.html</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/coteditor/CotEditor/releases/download/7.2.0/CotEditor_7.2.0.dmg" length="27885568" type="application/octet-stream" sparkle:edSignature="uQ9TeZgREgbO0GUD8kUu4vRO/UX5K/dL+Okq3JcJhXOnCn8r69G1RtekWzABRtKiyBEbbVl9HgwqxXfRtvkmCA=="></enclosure>
+            <sparkle:releaseNotesLink xml:lang="en">https://coteditor.com/releasenotes/7.2.1.en.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ja">https://coteditor.com/releasenotes/7.2.1.ja.html</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/coteditor/CotEditor/releases/download/7.2.1/CotEditor_7.2.1.dmg" length="27994624" type="application/octet-stream" sparkle:edSignature="9TJtXOdGsprGikllyDVIcX46WwcPUJrljNAoTN8vTfvSVEWW9WODSqGMu/KJyRFl8oABBnHZN5wh6uLXyJueBg=="></enclosure>
         </item>
 
         <item>
