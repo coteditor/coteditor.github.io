@@ -158,6 +158,14 @@ dfn {
 
 /*___2.layout________________________________________________________________*/
 
+/* scroll */
+:root {
+	@media (prefers-reduced-motion: no-preference) {
+		scroll-behavior: smooth;
+	}
+}
+
+
 /* body */
 body {
 	--body-padding-block: 15px;
