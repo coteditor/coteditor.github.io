@@ -6,7 +6,7 @@
    author  : 1024jp <wolfrosch.com>
    site    : coteditor.com
    target  : all pages
-   lastMod : 2026-11
+   lastMod : 2026-12
   ////////////////////////////////////// */
 
 /*___0.universal_reset_______________________________________________________*/
@@ -158,15 +158,26 @@ dfn {
 
 /*___2.layout________________________________________________________________*/
 
+/* scroll */
+:root {
+	@media (prefers-reduced-motion: no-preference) {
+		scroll-behavior: smooth;
+	}
+}
+
+
 /* body */
 body {
+	--body-padding-block: 15px;
+	--body-padding-inline: 20px;
+	
 	font: 15px -apple-system, 'Helvetica Neue', sans-serif;
 	letter-spacing: 0.01em;
 	color: var(--text);
 	
 	background: var(--background);
-	padding-block: 15px;
-	padding-inline: 20px;
+	padding-block: var(--body-padding-block);
+	padding-inline: var(--body-padding-inline);
 }
 
 
@@ -175,8 +186,30 @@ body > header {
 	font: 200 18px/1.0 'Avenir', 'Helvetica Neue', sans-serif;
 	letter-spacing: 0.05em;
 	color: var(--secondary-text);
-	min-height: 16px;
-	position: relative;
+	
+	position: sticky;
+	inset-block-start: 0;
+	z-index: 10;
+	
+	display: flex;
+	align-items: center;
+	gap: 1em;
+	min-height: 52px;
+	margin-block-start: calc(-1 * var(--body-padding-block));
+	margin-inline: calc(-1 * var(--body-padding-inline));  /* extend to the window edges */
+	padding-block: 6px;
+	padding-inline: max(var(--body-padding-inline), 20px);
+	
+	background-color: light-dark(hsl(0 0% 100% / .72), hsl(0 0% 12% / .72));
+	backdrop-filter: blur(20px) saturate(180%);
+	box-shadow: 0 0.5px 0 var(--separator);
+	
+	/* show the bar only after the page is scrolled */
+	@supports (animation-timeline: scroll()) {
+		animation: header-material linear both;
+		animation-timeline: scroll();
+		animation-range: 0 40px;
+	}
 	
 	& a {
 		color: inherit;
@@ -191,16 +224,17 @@ body > header {
 		}
 	}
 	& > a:first-child {
-		font-size: 26px;
+		font-size: 22px;
+		white-space: nowrap;
 		
 		&::before {
 			display: inline-block;
 			content: '';
-			width: 48px;
-			height: 48px;
+			width: 36px;
+			height: 36px;
 			background: url('../img/appicon/128@2x.png');
-			background-size: 48px;
-			vertical-align: -14px;
+			background-size: 36px;
+			vertical-align: -10px;
 			margin-inline-end: 4px;
 			transition: rotate 0.67s ease;
 		}
@@ -213,11 +247,7 @@ body > header {
 		}
 	}
 	& > nav {
-		position: absolute;
-		inset-block-start: 8px;
-		inset-inline-end: 0;
-		padding-block: 1em;
-		padding-inline: 2em;
+		margin-inline-start: auto;
 		
 		& ul {
 			display: flex;
@@ -234,6 +264,13 @@ body > header {
 				content: url('parts/x_large-dark.svg');
 			}
 		}
+	}
+}
+@keyframes header-material {
+	from {
+		background-color: transparent;
+		box-shadow: 0 0.5px 0 transparent;
+		backdrop-filter: none;
 	}
 }
 
@@ -401,28 +438,12 @@ p.addition {
 
 @media (width <= 700px) {
 	body {
-		padding-block: 0.75rem;
-		padding-inline: 1rem;
+		--body-padding-block: 0.75rem;
+		--body-padding-inline: 1rem;
 	}
 
-	body > header {
-		text-align: center;
-		padding-block-start: 0.5em;
-		
-		& > a:first-child {
-			display: inline-block;
-		}
-		& > nav {
-			position: static;
-			padding-block: 1em 0;
-			padding-inline: 0;
-			text-align: center;
-			
-			& ul {
-				justify-content: center;
-				gap: 0.45em 1em;
-			}
-		}
+	body > header > nav ul {
+		gap: 0.45em 1em;
 	}
 
 	main {
@@ -445,21 +466,23 @@ p.addition {
 
 @media (width <= 520px) {
 	body {
+		--body-padding-inline: 0.75rem;
+		
 		font-size: 14px;
-		padding-inline: 0.75rem;
 	}
 
 	body > header {
 		font-size: 16px;
+		padding-inline: 0.75rem;
 		
 		& > a:first-child {
-			font-size: 22px;
+			font-size: 19px;
 			
 			&::before {
-				width: 40px;
-				height: 40px;
-				background-size: 40px;
-				vertical-align: -11px;
+				width: 30px;
+				height: 30px;
+				background-size: 30px;
+				vertical-align: -8px;
 			}
 		}
 	}
@@ -467,5 +490,12 @@ p.addition {
 	main {
 		margin-block: 1.25rem;
 		margin-inline: auto;
+	}
+}
+
+@media (width <= 360px) {
+	body > header > a:first-child {
+		width: 30px;  /* show only the icon */
+		overflow: hidden;
 	}
 }
