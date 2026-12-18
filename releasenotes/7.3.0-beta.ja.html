@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head prefix="og: http://ogp.me/ns#">
+	<meta charset="UTF-8"/>
+
+	<title>CotEditor 7.3.0βの変更点 - CotEditor</title>
+
+	<meta name="viewport" content="width=device-width, initial-scale=1"/>
+	<meta name="description"  content="CotEditor 7.3.0βの変更点"/>
+
+	<meta property="og:type"         content="article"/>
+	<meta property="og:url"          content="https://coteditor.com/releasenotes/7.3.0-beta.ja"/>
+	<meta property="og:title"        content="CotEditor"/>
+	<meta property="og:description"  content="CotEditor 7.3.0βの変更点"/>
+	<meta property="og:image"        content="https://coteditor.com/img/appicon/512@2x.png"/>
+	<meta property="og:site_name"    content="CotEditor"/>
+	<meta property="og:locale"       content="ja_JP"/>
+	<meta property="twitter:card"    content="summary"/>
+	<meta property="twitter:creator" content="@CotEditor"/>
+
+	<link rel="shortcut icon" href="/favicon.png"    type="image/png" sizes="16x16"/>
+	<link rel="shortcut icon" href="/favicon@2x.png" type="image/png" sizes="32x32"/>
+	<link rel="alternate"     href="7.3.0-beta.en" hreflang="en"/>
+	<link rel="stylesheet"    href="../css/common.css"/>
+	<link rel="stylesheet"    href="../css/releasenotes.css"/>
+</head>
+
+<body class="prerelease">
+<header>
+	<a href="/">CotEditor</a>
+</header>
+
+<main>
+<p class="attention">⚠️ <strong>これはプレリリース版です。</strong></p>
+
+<section class="highlights">
+<h1>CotEditor 7.3のハイライト</h1>
+
+<dl>
+	<dt>Gitの変更箇所をひと目で</dt>
+	<dd>最後のコミットから変更した行やファイルに、エディタとファイルブラウザでマークが付くようになりました。</dd>
+
+	<dt>プロジェクトごとのスタイルで</dt>
+	<dd>インデントや改行コードなどをプロジェクトの.editorconfigファイルに合わせられるようになりました。</dd>
+
+	<dt>連番をかんたんに挿入</dt>
+	<dd>選択した行や各挿入ポイントに、好みの書式で連番を挿入できるようになりました。</dd>
+</dl>
+</section>
+
+
+
+<article>
+	<header>
+		<h1>CotEditor 7.3.0-beta</h1>
+		<p>リリース: <time>2026-12-18</time></p>
+	</header>
+
+	<section>
+		<h2>新機能</h2>
+
+		<ul>
+			<li><a href="about_git.html">Gitリポジトリの変更箇所</a>を示すため、最後のコミットから変更した行には行番号ビューで、変更のあるファイルにはファイルブラウザでマークを表示</li>
+			<li>ファイルブラウザのフィルタフィールドにGitで変更のあるファイルだけを表示するボタンを追加</li>
+			<li>「検索」メニューに、最後のコミットから変更した行を順にたどる「次のGitの変更箇所へジャンプ」と「前のGitの変更箇所へジャンプ」コマンドを追加</li>
+			<li><a href="about_editorconfig.html">EditorConfig</a>に対応し、CotEditorが読み取れるフォルダ内の書類に<code>.editorconfig</code>ファイルの設定を適用</li>
+			<li>「テキスト」メニューに「連番を挿入」コマンドを追加</li>
+			<li>エディタのVoiceOverローターに、アウトライン項目間を移動する「アウトライン」を追加</li>
+		</ul>
+	</section>
+
+
+	<section>
+		<h2>改良</h2>
+
+		<ul>
+			<li>「CotEditorの新機能」ウインドウで、前回の起動以降にリリースされた各バージョンの新機能を紹介し、ページを切り替えて以前のバージョンの新機能も確認できるように改良</li>
+			<li>アプリ全体でラベルやメッセージの文言を見直し</li>
+			<li>設定や複数置換ウインドウで並べ替えができるリストのコンテキストメニューに「上に移動」と「下に移動」コマンドを追加し、ドラッグせずに順序を変更できるように改良</li>
+			<li>VoiceOverサポートを改善</li>
+			<li>一般的な長さの書類では、開いた直後からスクローラに書類全体の長さが反映されるように改良</li>
+			<li>UNIXスクリプトの出力を実行開始時の範囲に反映し、実行中に書類のテキストが変更された場合は反映しないように変更</li>
+			<li>改行コードを変更しても選択範囲と挿入ポイントが同じ位置に保たれるように改良</li>
+			<li>非常に大きな書類で「すべて置換」を実行するときのメモリ使用量を抑え、クラッシュのリスクを低減</li>
+			<li>非常に大きな書類でのメモリ使用量を抑え、クラッシュのリスクを低減するためtree-sitterベースのシンタックスハイライトを20,000,000文字までに制限</li>
+			<li>Erlang, Fortran, MATLABシンタックスのスマートインデントを改善</li>
+			<li>MATLABシンタックスを更新して、ハイライトを改善（Yvesさんに感謝!）</li>
+			<li>tree-sitter-c-sharpを0.25.0に更新</li>
+			<li>tree-sitter-scalaを0.26.15に更新</li>
+			<li>全体的な安定性とパフォーマンスを改善</li>
+			<li><span class="trivial">trivial</span>: ステータスバーの外観を調整</li>
+			<li><span class="trivial">trivial</span>: 「条件で並び替え」ダイアログのサンプル行の外観を改善</li>
+			<li><span class="trivial">trivial</span>: 「警告」インスペクタの非互換文字リストで、ゼロ幅スペースなどの目に見えない書式文字をコードポイントで表示</li>
+			<li><span class="label">非AppStore版</span>: Sparkleを2.10.1から2.11.0に更新</li>
+			<li><span class="trivial">開発</span>: ビルド環境をXcode 27.3に更新</li>
+		</ul>
+	</section>
+
+
+	<section>
+		<h2>修正</h2>
+
+		<ul>
+			<li>ナビゲーションバーが非表示のときに、エディタの一部がツールバーの下に隠れていた複数の不具合を修正</li>
+			<li>書類を縦書きで開くとステータスバーの上に余白が残っていた不具合を修正</li>
+			<li>非常に大きな書類や、多数のURLを含む書類（「書類中のURLをリンク」が有効な場合）で、VoiceOverなどのアクセシビリティアプリがポインタの下の内容を読み取ると、CotEditorが応答しなくなったりクラッシュしたりすることがあった不具合を修正</li>
+			<li>書類を閉じたりシンタックスを変更したりしたあとも、tree-sitterベースのシンタックス解析がCPUを使い続けることがあった不具合を修正</li>
+			<li>シンタックスを編集しても、すでにそのシンタックスを使用している書類にコメント記号や入力補完候補などの変更が反映されなかった不具合を修正</li>
+			<li>UNIXスクリプトの<code>InsertAfterSelection</code>オプションで、出力が選択範囲のあとではなく前に挿入されていた不具合を修正</li>
+			<li>一部の書類を開くときにアプリがクラッシュする可能性がある不具合に対処</li>
+			<li>「検索」ウインドウの「すべて検索」の結果から長い行をコピーすると、行の一部しかコピーされなかった不具合を修正</li>
+			<li>設定の書き出しと読み込みのダイアログで、項目を1つも選択していなくても先に進めたり「設定」を含まないアーカイブでも「設定」が項目に表示されたりした不具合を修正</li>
+			<li><span class="trivial">trivial</span>: 文章の方向が右から左のときに、行番号ビューの背景がエディタの背景と一致しなかった不具合を修正</li>
+		</ul>
+	</section>
+
+
+	<section>
+		<h2>既知の問題</h2>
+
+		<ul>
+			<li>新たに追加された一部の文字列はまだチェコ語とヒンディー語、韓国語、ポーランド語、ポルトガル語にはローカライズされていません</li>
+		</ul>
+	</section>
+
+
+	<p><a href="7.2.1.ja">以前のリリースノート</a></p>
+</article>
+</main>
+
+
+<footer>
+	<p class="copyright">© 2026 CotEditor Project</p>
+</footer>
+</body>
+</html>
