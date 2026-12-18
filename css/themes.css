@@ -1,0 +1,33 @@
+@charset "UTF-8";
+
+/* /////////////////////////////////////
+   CotEditor Themes Page Style Sheet
+   
+   author  : halacoglu <https://github.com/halacoglu>
+   site    : coteditor.com
+   target  : themes page
+   lastMod : 2026-12
+  ////////////////////////////////////// */
+
+div.gallery {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: flex-start;
+}
+
+div.theme {
+	margin: 5px;
+	border: 0px solid #ccc;
+	width: 320px;
+}
+
+div.theme img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+div.theme div.desc {
+	padding: 5px;
+	text-align: center;
+}
