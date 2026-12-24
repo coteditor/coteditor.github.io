@@ -6,15 +6,15 @@
         <description>Most recent changes with links to updates.</description>
 
         <item>
-            <title>CotEditor 7.3.0-beta</title>
-            <pubDate>Fri, 18 Dec 2026 17:06:05 +0900</pubDate>
+            <title>CotEditor 7.3.0-beta.2</title>
+            <pubDate>Thu, 24 Dec 2026 19:30:00 +0900</pubDate>
             <sparkle:channel>prerelease</sparkle:channel>
-            <sparkle:version>871</sparkle:version>
-            <sparkle:shortVersionString>7.3.0-beta</sparkle:shortVersionString>
+            <sparkle:version>873</sparkle:version>
+            <sparkle:shortVersionString>7.3.0-beta.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink xml:lang="en">https://coteditor.com/releasenotes/7.3.0-beta.en.html</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="ja">https://coteditor.com/releasenotes/7.3.0-beta.ja.html</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/coteditor/CotEditor/releases/download/7.3.0-beta/CotEditor_7.3.0-beta.dmg" length="28526592" type="application/octet-stream" sparkle:edSignature="4UulOWFlihYaFrim10CRYwFCJQDPXP2H2waHMEk0kzCgOoaNVkLziRiqpJvd9hhxY50Kdpl0XBljhGthTAUbAw=="></enclosure>
+            <sparkle:releaseNotesLink xml:lang="en">https://coteditor.com/releasenotes/7.3.0-beta.2.en.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ja">https://coteditor.com/releasenotes/7.3.0-beta.2.ja.html</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/coteditor/CotEditor/releases/download/7.3.0-beta.2/CotEditor_7.3.0-beta.2.dmg" length="28511232" type="application/octet-stream" sparkle:edSignature="Dzbdxg03tDgwHetQuCQI3C/xzQQiu8+DKBrkokHEn2OgeNOnIMu/ghIngqpEDwzZm2WyJXm99OVuAKYgKHR1Ag=="></enclosure>
         </item>
 
         <item>
